@@ -3,7 +3,16 @@ name = "rs-convert2ascii"
 version = "0.1.0"
 edition = "2024"
 
+description = "Converts the input text to ascii."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-convert2ascii"
+homepage = "https://github.com/takanoriyanagitani/rs-convert2ascii"
+documentation = "https://docs.rs/rs-convert2ascii/latest"
+keywords = ["ascii", "convert", "wasi"]
+
 exclude = [
+  "rs-convert2ascii.wasm",
+  "opt.wasm",
 ]
 
 [lints.rust]
